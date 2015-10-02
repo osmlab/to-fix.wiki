@@ -1,4 +1,4 @@
-## Prepare your CSV file
+**Prepare your CSV file**
 
 To add a new task in to-fix or to update a task, you need a data source of issues that need to be fixed. Create a CSV file that matches the [format of existing tasks](Task data format). You can use [csvkit](https://csvkit.readthedocs.org/) to transform your existing CSV or XLS data.  To create a task in a new format, you will need to add the frontend logic to handle the data [here](https://github.com/osmlab/to-fix/blob/gh-pages/src/components/task.js#L40-L132).
 
@@ -8,7 +8,7 @@ Tools to generate CSV issues:
 - https://github.com/osmlab/csv-err
 - https://github.com/mapbox/tile-reduce-watchbot/tree/mbtiles
 
-## Create a new task in To-fix
+**Create a new task in To-fix**
 
 Go to `Admin` --> `Add a task`
 
@@ -19,7 +19,7 @@ Go to `Admin` --> `Add a task`
 - Password : `*****`
 - All data will randomize the data in DB, if you don't want , click in check
 
-## Update a task in To-fix
+**Update a task in To-fix**
 
 When a task was completed , we can update it,  select  task and  go to `Admin` --> `Edit this task`
 
