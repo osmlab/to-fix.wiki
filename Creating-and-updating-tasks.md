@@ -19,10 +19,8 @@ Existing data sources:
 
 **Update a task in To-fix**
 
-When a task was completed , we can update it,  select  task and  go to `Admin` --> `Edit this task`
+When a task was completed , it can be updated with a new CSV,  select the task and  go to `Admin` --> `Edit this task`
 
 ![image](https://cloud.githubusercontent.com/assets/1152236/10253843/679eff04-6905-11e5-999b-a2a59cd3ed50.png)
 
-- Password : 
-
-- If the  change the `source` take on mind  it  will be one of the other existing source or in other case you have to add code for the new format file.
+- **Important** Loading a CSV in the incorrect format for the task can break the loader since the task cannot be updated till it is complete.
