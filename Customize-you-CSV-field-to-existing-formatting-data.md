@@ -41,7 +41,8 @@ way,343407349,POINT (25.609719 -33.962493)
 * Password : *xxxx*
 * Choose CSV : *Choose the sample-fixed.csv*
 
-https://github.com/osmlab/to-fix/wiki/Creating-and-updating-tasks#create-a-new-task-in-to-fix
+[check out how to create a task](https://github.com/osmlab/to-fix/wiki/Creating-and-updating-tasks#create-a-new-task-in-to-fix
+)
 
 ##### Format for  "unconnected" source
 
@@ -80,6 +81,7 @@ way_id,node_id,geom
 * Password : *xxxx*
 * Choose CSV : *Choose the sample-fixed.csv*
 
-https://github.com/osmlab/to-fix/wiki/Creating-and-updating-tasks#create-a-new-task-in-to-fix
+[check out how to create a task](https://github.com/osmlab/to-fix/wiki/Creating-and-updating-tasks#create-a-new-task-in-to-fix
+)
 
 If you want create other a task using other formats from the existing formats, here we have all the formats supported by to-fix https://github.com/osmlab/to-fix/wiki/Task%20sources
