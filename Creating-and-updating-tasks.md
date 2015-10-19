@@ -8,7 +8,7 @@ Existing data sources:
 - https://github.com/osmlab/csv-err
 - https://github.com/mapbox/tile-reduce-watchbot/tree/mbtiles
 
-**Create a new task in To-fix**
+### Create a new task in To-fix
 
 - Go to `Admin` --> `Add a task`
 
@@ -17,7 +17,7 @@ Existing data sources:
 - **source** If your CSV file matches with an existing format, mention the correct source
 - **randomize** Select if you dont want to-fix to load issues in random order
 
-**Update a task in To-fix**
+### Update a task in To-fix
 
 When a task was completed , it can be updated with a new CSV,  select the task and  go to `Admin` --> `Edit this task`
 
