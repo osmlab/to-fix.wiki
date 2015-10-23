@@ -83,4 +83,4 @@ way_id,node_id,geom
 [Check out the page on how to create a task](https://github.com/osmlab/to-fix/wiki/Creating-and-updating-tasks#create-a-new-task-in-to-fix
 )
 
-If you want to create other a task using other formats from the existing formats, here we have all the formats supported by to-fix https://github.com/osmlab/to-fix/wiki/Task%20sources
+If you want to create other tasks using csv from a different source, please check out our [page on the formats supported by to-fix](https://github.com/osmlab/to-fix/wiki/Task%20sources)
