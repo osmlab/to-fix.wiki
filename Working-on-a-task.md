@@ -58,4 +58,4 @@ To-fix is a QA tool that provides micro tasks for improving the map data on OSM.
 
 ####JOSM Plugin
 
-You can also work on to-fix using JOSM plugin and avoid switching windows between browser and mapping editor. [Details on working with the plugin can be found here](https://github.com/osmlab/to-fix/wiki/JOSM-plugin-for-to-fix).
+You can also work on to-fix tasks using JOSM plugin and avoid switching windows between browser and mapping editor. [Details on working with the plugin can be found here](https://github.com/osmlab/to-fix/wiki/JOSM-plugin-for-to-fix).
