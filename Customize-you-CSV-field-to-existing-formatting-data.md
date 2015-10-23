@@ -1,5 +1,4 @@
-We know you can get different CSV formats of errors in map, We well give you some examples how to customize this files to existing formats.
-
+Different sources generate varying CSV formats of map errors. This has to customised to be fed into To-fix. Here are examples of how to do the same.
 ##### Format for  "keepright" source 
 
 
@@ -14,7 +13,7 @@ way_id,geom
 343407349,POINT (25.609719 -33.962493)
 
 ```
-- **Step 2** Execute the next query for obtain `object_type, object_id, st_astext` format
+- **Step 2** Execute the following query to obtain `object_type, object_id, st_astext` format
 
 `$ csvsql --query "select 'way' as object_type, m.way_id as object_id, m.geom as st_astext from sample as m;" sample.csv > sample-fixed.csv`
 
@@ -41,7 +40,7 @@ way,343407349,POINT (25.609719 -33.962493)
 * Password : *xxxx*
 * Choose CSV : *Choose the sample-fixed.csv*
 
-[check out how to create a task](https://github.com/osmlab/to-fix/wiki/Creating-and-updating-tasks#create-a-new-task-in-to-fix
+[Check out the page on how to create a task](https://github.com/osmlab/to-fix/wiki/Creating-and-updating-tasks#create-a-new-task-in-to-fix
 )
 
 ##### Format for  "unconnected" source
@@ -56,7 +55,7 @@ X,Y,rank,problem_id,way_id,node_id,highwaykey,distance,iso_a2
 
 ```
 
-- **Step 2** Execute the next query for obtain `way_id,node_id,geom` format
+- **Step 2** Execute the following query for obtain `way_id,node_id,geom` format
 
 `$ csvsql --query "select m.way_id,m.node_id, 'POINT('|| m.X ||' '|| m.Y || ')' as geom from sample as m;" sample.csv > sample-fixed.csv`
 
@@ -81,7 +80,7 @@ way_id,node_id,geom
 * Password : *xxxx*
 * Choose CSV : *Choose the sample-fixed.csv*
 
-[check out how to create a task](https://github.com/osmlab/to-fix/wiki/Creating-and-updating-tasks#create-a-new-task-in-to-fix
+[Check out the page on how to create a task](https://github.com/osmlab/to-fix/wiki/Creating-and-updating-tasks#create-a-new-task-in-to-fix
 )
 
-If you want create other a task using other formats from the existing formats, here we have all the formats supported by to-fix https://github.com/osmlab/to-fix/wiki/Task%20sources
+If you want to create other a task using other formats from the existing formats, here we have all the formats supported by to-fix https://github.com/osmlab/to-fix/wiki/Task%20sources
