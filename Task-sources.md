@@ -180,30 +180,50 @@ X,Y,rank,problem_id,way_id,node_id,highwaykey,distance,iso_a2
 #### Unconnected major
 - Link : http://osmlab.github.io/to-fix/#/task/unconnectedmajor
 - Source : unconnected
+- Error detector: [osmlint](https://github.com/osmlab/osmlint)-nodeEndingNearHighway(major)
+- CSV generator : [osmlint2csv](https://github.com/osmlab/osmlint2csv)
 
 *CSV format file*
 ```csv
-X,Y,rank,problem_id,way_id,node_id,highwaykey,iso_a2
--59.449887,-28.246285,5,2112,255455001,494480689,5,1,AR
-79.959161,16.990354,45,7746,265800665,2714253039,9,5,IN
-140.505073,37.292794,50,1147,106488616,1225053053,10,5,JP
-65.339916,38.874754,9,4288,185318735,1958842408,9,1,UZ
--100.353,25.728157,45,266,79661133,1955540286,9,5,MX
-77.891207,18.658149,9,13111,365678912,3696807170,9,1,IN
+way_id,st_astext
+211099533,POINT(24.736281037330627 64.83563525225401)
+26989622,POINT(-21.818155646324158 64.11654398555541)
+80869425,POINT(7.5436002016067505 62.61698690105061)
+105620564,POINT(-114.05225336551666 62.57747408423663)
+261017176,POINT(10.551729798316956 62.122580158436335)
 ```
 
 #### Unconnected minor
 - Link : http://osmlab.github.io/to-fix/#/task/unconnectedminor
 - Source : unconnected
+- Error detector: [osmlint](https://github.com/osmlab/osmlint)-nodeEndingNearHighway(minor)
+- CSV generator : [osmlint2csv](https://github.com/osmlab/osmlint2csv)
 
 *CSV format file*
 ```csv
-way_id,node_id,st_astext
-326028617,3326486840,POINT(-43.228483 -22.97522)
-345275735,3519614727,POINT(19.827188 50.105934)
-337128091,3442304308,POINT(133.320903 34.477667)
-340641339,3478884065,POINT(31.302144 8.236951)
-359919814,3645425465,POINT(-104.221106 32.439037)
+way_id,st_astext
+387660631,POINT(45.17776072025299 65.29230857406861)
+48322133,POINT(-20.200000405311584 65.22429149050328)
+39227077,POINT(21.410486698150635 65.32645635703676)
+173906449,POINT(77.72019267082214 65.26118547824714)
+23651442,POINT(28.506930470466614 65.08251273593774)
+359746662,POINT(11.697408556938171 65.06533271640376)
+```
+
+#### Unconnected path
+- Link : http://osmlab.github.io/to-fix/#/task/unconnectedpaths
+- Source : unconnected
+- Error detector: [osmlint](https://github.com/osmlab/osmlint)-nodeEndingNearHighway(path)
+- CSV generator : [osmlint2csv](https://github.com/osmlab/osmlint2csv)
+
+*CSV format file*
+```csv
+way_id,st_astext
+177858832,POINT(-21.801016330718994 65.24282692029055)
+250875541,POINT(-14.010041356086731 65.26123037650376)
+154078376,POINT(21.526899933815002 65.2040940311496)
+253395168,POINT(21.370559334754944 65.30969386841619)
+290527990,POINT(18.008217215538025 65.26458181576066)
 ```
 
 #### USA overlapping buildings
