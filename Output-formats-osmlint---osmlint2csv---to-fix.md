@@ -1,8 +1,10 @@
-#### Node ending near highway - (major,minor,footpath)
+# Proposed output formats osmlint - osmlint2csv - to-fix
 
-- Error detector: https://github.com/osmlab/osmlint/tree/master/validators/nodeEndingNearHighway/map.js
-- CSV generator: https://github.com/osmlab/osmlint2csv/blob/master/converters/nodeEndingNearHighway/index.js.
-- Major roads: Motorway,trunk,primary,secondary,tertiary,motorway_link,trunk_link,primary_link,secondary_link,tertiary_link
+#### Node ending near highway 
+ **major,minor,footpath**
+- [Error detector](https://github.com/osmlab/osmlint/tree/master/validators/nodeEndingNearHighway/map.js)
+- [CSV generator](https://github.com/osmlab/osmlint2csv/blob/master/converters/nodeEndingNearHighway/index.js)
+- Major roads : motorway,trunk,primary,secondary,tertiary,motorway_link,trunk_link,primary_link,secondary_link,tertiary_link
 - Minor roads: unclassified,residential,living_street,service,road
 - Path roads: pedestrian,track,footway,path,cycleway,steps
 - source : osmlint-nodeEndingNearHighway
@@ -16,10 +18,11 @@ fromway,toway,geom
 82236176,199194708,POINT(-5.9327014 37.4185042)
 ```
 
-#### Crossing highways (major-major,major-minor,major-path,minor-minor,minor-path,path-path)
+#### Crossing highways
 
-- Error detector: https://github.com/osmlab/osmlint/blob/master/validators/crossingHighways/map.js
-- CSV generator: https://github.com/osmlab/osmlint2csv/blob/master/converters/crossingHighways/index.js
+**major-major,major-minor,major-path,minor-minor,minor-path,path-path**
+- [Error detector](https://github.com/osmlab/osmlint/blob/master/validators/crossingHighways/map.js)
+- [CSV generator](https://github.com/osmlab/osmlint2csv/blob/master/converters/crossingHighways/index.js)
 - Major roads : motorway,trunk,primary,secondary,tertiary,motorway_link,trunk_link,primary_link,secondary_link,tertiary_link
 - Minor roads: unclassified,residential,living_street,service,road
 - Path roads: pedestrian,track,footway,path,cycleway,steps
@@ -34,14 +37,15 @@ fromway,toway,geom
 175622666,261701676,POINT(27.4329149 -11.6817236)
 ```
 
-#### Overlap highways (major-major,major-minor,major-path,minor-minor,minor-path,path-path)
+#### Overlap highways 
 
-- Error detector: https://github.com/osmlab/osmlint/blob/master/validators/overlapHighways/map.js
-- CSV generator: https://github.com/osmlab/osmlint2csv/blob/master/converters/overlapHighways/index.js
+**major-major,major-minor,major-path,minor-minor,minor-path,path-path**
+- [Error detector](https://github.com/osmlab/osmlint/blob/master/validators/overlapHighways/map.js)
+- [CSV generator](https://github.com/osmlab/osmlint2csv/blob/master/converters/overlapHighways/index.js)
 - Major roads : motorway,trunk,primary,secondary,tertiary,motorway_link,trunk_link,primary_link,secondary_link,tertiary_link
 - Minor roads: unclassified,residential,living_street,service,road
 - Path roads: pedestrian,track,footway,path,cycleway,steps
-- source : osmlint-overlaphighways
+- source : osmlint-crossinghighways
 - geom type: point, multipoint
 
 *CSV format file*
