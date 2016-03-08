@@ -2,7 +2,7 @@
 
 - Error detector: https://github.com/osmlab/osmlint/tree/master/validators/nodeEndingNearHighway/map.js
 - CSV generator: https://github.com/osmlab/osmlint2csv/blob/master/converters/nodeEndingNearHighway/index.js.
-- Major roads : motorway,trunk,primary,secondary,tertiary,motorway_link,trunk_link,primary_link,secondary_link,tertiary_link
+- Major roads: Motorway,trunk,primary,secondary,tertiary,motorway_link,trunk_link,primary_link,secondary_link,tertiary_link
 - Minor roads: unclassified,residential,living_street,service,road
 - Path roads: pedestrian,track,footway,path,cycleway,steps
 - source : osmlint-nodeEndingNearHighway
