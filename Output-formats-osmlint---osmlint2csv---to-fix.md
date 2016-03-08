@@ -1,5 +1,3 @@
-# Proposed output formats osmlint - osmlint2csv - to-fix
-
 #### Node ending near highway 
  **major,minor,footpath**
 - [Error detector](https://github.com/osmlab/osmlint/tree/master/validators/nodeEndingNearHighway/map.js)
