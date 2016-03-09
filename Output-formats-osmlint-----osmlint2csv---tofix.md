@@ -55,3 +55,21 @@ fromway,toway,geom
 "POINT(-80.68297684192657 -5.180266488499271)"
 "POINT(-80.6819361448288 -5.180619093886534)"
 ```
+
+#### Unconnected Highways
+
+ **major,minor,footpath**
+- [Error detector](https://github.com/osmlab/osmlint/blob/master/validators/unconnectedHighways/map.js)
+- [CSV generator](https://github.com/osmlab/osmlint2csv/blob/master/converters/unconnectedHighways/index.js)
+- Major roads : motorway,trunk,primary,secondary,tertiary,motorway_link,trunk_link,primary_link,secondary_link,tertiary_link
+- Minor roads: unclassified,residential,living_street,service,road
+- Path roads: pedestrian,track,footway,path,cycleway,steps
+- source : osmlint-unconnectedhighways
+- geom type: LineString
+
+*CSV format file*
+```csv
+"geom"
+"LINESTRING (-77.14467644691467 -9.48480495196688,-77.14452087879181 -9.48490019144559)"
+"LINESTRING (-75.38918137550354 -10.590885315498937,-75.38448214530945 -10.588565172186122)"
+```
