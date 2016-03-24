@@ -1,11 +1,11 @@
-#### Node ending near highway 
+#### Unconnected major highways
  **major,minor,footpath**
 - [Error detector](https://github.com/osmlab/osmlint/tree/master/validators/nodeEndingNearHighway/map.js)
 - [CSV generator](https://github.com/osmlab/osmlint2csv/blob/master/converters/nodeEndingNearHighway/index.js)
 - Major roads : motorway,trunk,primary,secondary,tertiary,motorway_link,trunk_link,primary_link,secondary_link,tertiary_link
 - Minor roads: unclassified,residential,living_street,service,road
 - Path roads: pedestrian,track,footway,path,cycleway,steps
-- source : osmlint-nodeEndingNearHighway
+- source : osmlint-unconnectedhighways
 - geom type: point
 
 *CSV format file*
@@ -16,7 +16,7 @@ fromway,toway,geom
 82236176,199194708,POINT(-5.9327014 37.4185042)
 ```
 
-#### Crossing highways
+#### Crossing major highways
 
 **major-major,major-minor,major-path,minor-minor,minor-path,path-path**
 - [Error detector](https://github.com/osmlab/osmlint/blob/master/validators/crossingHighways/map.js)
