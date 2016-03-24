@@ -36,7 +36,7 @@ fromway,toway,geom
 "POINT(-81.28464474320437 -4.457288942690652)"
 ```
 
-#### Overlap highways 
+#### Overlap major highways 
 
 **major-major,major-minor,major-path,minor-minor,minor-path,path-path**
 - [Error detector](https://github.com/osmlab/osmlint/blob/master/validators/overlapHighways/map.js)
@@ -56,7 +56,7 @@ fromway,toway,geom
 "POINT(-80.6819361448288 -5.180619093886534)"
 ```
 
-#### Unconnected Highways
+#### Islands major highways
 
  **major,minor,footpath**
 - [Error detector](https://github.com/osmlab/osmlint/blob/master/validators/unconnectedHighways/map.js)
@@ -64,7 +64,7 @@ fromway,toway,geom
 - Major roads : motorway,trunk,primary,secondary,tertiary,motorway_link,trunk_link,primary_link,secondary_link,tertiary_link
 - Minor roads: unclassified,residential,living_street,service,road
 - Path roads: pedestrian,track,footway,path,cycleway,steps
-- source : osmlint-unconnectedhighways
+- source : osmlint-Islandsmajorhighways
 - geom type: LineString
 
 *CSV format file*
