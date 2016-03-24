@@ -5,7 +5,7 @@
 - Major roads : motorway,trunk,primary,secondary,tertiary,motorway_link,trunk_link,primary_link,secondary_link,tertiary_link
 - Minor roads: unclassified,residential,living_street,service,road
 - Path roads: pedestrian,track,footway,path,cycleway,steps
-- source : osmlint-unconnectedhighways
+- source : osmlint-point
 - geom type: point
 
 *CSV format file*
@@ -26,16 +26,17 @@ way,geom
 - Major roads : motorway,trunk,primary,secondary,tertiary,motorway_link,trunk_link,primary_link,secondary_link,tertiary_link
 - Minor roads: unclassified,residential,living_street,service,road
 - Path roads: pedestrian,track,footway,path,cycleway,steps
-- source : osmlint-crossinghighways
+- source : osmlint-point
 - geom type: point
 
 *CSV format file*
 ```csv
-"geom"
-"POINT(-76.36533861109056 -2.742174364799334)"
-"POINT(-75.04599417787446 -3.8267527969529067)"
-"POINT(-81.28538083027053 -4.457068304761583)"
-"POINT(-81.28464474320437 -4.457288942690652)"
+way,geom
+73043418,POINT(47.49666970988123 64.83325889675513)
+38288556,POINT(-22.12596812848433 64.02385313374712)
+38288556,POINT(-22.12563276933215 64.02366202556537)
+24352091,POINT(-22.207881731742486 64.00676971921467)
+24352091,POINT(-22.20769688923596 64.00660084744975)
 ```
 
 #### Overlap major highways 
