@@ -47,7 +47,7 @@ way,geom
 - Major roads : motorway,trunk,primary,secondary,tertiary,motorway_link,trunk_link,primary_link,secondary_link,tertiary_link
 - Minor roads: unclassified,residential,living_street,service,road
 - Path roads: pedestrian,track,footway,path,cycleway,steps
-- source : osmlint-overlaphighways 
+- source : osmlint-multipoint
 - geom type: point, multipoint
 
 *CSV format file*
@@ -67,7 +67,7 @@ way,geom
 - Major roads : motorway,trunk,primary,secondary,tertiary,motorway_link,trunk_link,primary_link,secondary_link,tertiary_link
 - Minor roads: unclassified,residential,living_street,service,road
 - Path roads: pedestrian,track,footway,path,cycleway,steps
-- source : osmlint-Islandsmajorhighways
+- source : osmlint-lineString
 - geom type: LineString
 
 *CSV format file*
