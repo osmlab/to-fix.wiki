@@ -1,7 +1,7 @@
 #### Unconnected major highways
  **major,minor,footpath**
-- [Error detector](https://github.com/osmlab/osmlint/tree/master/validators/nodeEndingNearHighway/map.js)
-- [CSV generator](https://github.com/osmlab/osmlint2csv/blob/master/converters/nodeEndingNearHighway/index.js)
+- [Error detector](https://github.com/osmlab/osmlint/tree/master/validators/unconnectedHighways)
+- [CSV generator](https://github.com/osmlab/osmlint2csv/blob/master/converters/unconnectedHighways)
 - Major roads : motorway,trunk,primary,secondary,tertiary,motorway_link,trunk_link,primary_link,secondary_link,tertiary_link
 - Minor roads: unclassified,residential,living_street,service,road
 - Path roads: pedestrian,track,footway,path,cycleway,steps
@@ -21,8 +21,8 @@ way,geom
 #### Crossing major highways
 
 **major-major,major-minor,major-path,minor-minor,minor-path,path-path**
-- [Error detector](https://github.com/osmlab/osmlint/blob/master/validators/crossingHighways/map.js)
-- [CSV generator](https://github.com/osmlab/osmlint2csv/blob/master/converters/crossingHighways/index.js)
+- [Error detector](https://github.com/osmlab/osmlint/blob/master/validators/crossingHighways)
+- [CSV generator](https://github.com/osmlab/osmlint2csv/blob/master/converters/crossingHighways)
 - Major roads : motorway,trunk,primary,secondary,tertiary,motorway_link,trunk_link,primary_link,secondary_link,tertiary_link
 - Minor roads: unclassified,residential,living_street,service,road
 - Path roads: pedestrian,track,footway,path,cycleway,steps
@@ -42,8 +42,8 @@ way,geom
 #### Overlap major highways 
 
 **major-major,major-minor,major-path,minor-minor,minor-path,path-path**
-- [Error detector](https://github.com/osmlab/osmlint/blob/master/validators/overlapHighways/map.js)
-- [CSV generator](https://github.com/osmlab/osmlint2csv/blob/master/converters/overlapHighways/index.js)
+- [Error detector](https://github.com/osmlab/osmlint/blob/master/validators/overlapHighways)
+- [CSV generator](https://github.com/osmlab/osmlint2csv/blob/master/converters/overlapHighways)
 - Major roads : motorway,trunk,primary,secondary,tertiary,motorway_link,trunk_link,primary_link,secondary_link,tertiary_link
 - Minor roads: unclassified,residential,living_street,service,road
 - Path roads: pedestrian,track,footway,path,cycleway,steps
@@ -60,8 +60,8 @@ way,geom
 #### Islands major highways
 
  **major,minor,footpath**
-- [Error detector](https://github.com/osmlab/osmlint/blob/master/validators/unconnectedHighways/map.js)
-- [CSV generator](https://github.com/osmlab/osmlint2csv/blob/master/converters/unconnectedHighways/index.js)
+- [Error detector](https://github.com/osmlab/osmlint/blob/master/validators/unconnectedHighways)
+- [CSV generator](https://github.com/osmlab/osmlint2csv/blob/master/converters/unconnectedHighways)
 - Major roads : motorway,trunk,primary,secondary,tertiary,motorway_link,trunk_link,primary_link,secondary_link,tertiary_link
 - Minor roads: unclassified,residential,living_street,service,road
 - Path roads: pedestrian,track,footway,path,cycleway,steps
@@ -78,8 +78,8 @@ way,geom
 
 #### Tiger Delta
 
-- [Error detector](https://github.com/osmlab/osmlint/blob/master/validators/unconnectedHighways/map.js)
-- [CSV generator](https://github.com/osmlab/osmlint2csv/blob/master/converters/unconnectedHighways/index.js)
+- [Error detector](https://github.com/osmlab/osmlint/tree/tigerdelta/validators/tigerDelta)
+- [CSV generator](https://github.com/osmlab/osmlint2csv/blob/master/converters/tigerDelta)
 - source : osmlint-linestring
 - geom type: LineString
 
