@@ -18,6 +18,28 @@ way,geom
 
 ```
 
+#### Unconnected minor highways
+ **major,minor,footpath**
+- [Error detector](https://github.com/osmlab/osmlint/tree/master/validators/unconnectedHighways)
+- [CSV generator](https://github.com/osmlab/osmlint2csv/blob/master/converters/unconnectedHighways)
+- Major roads : motorway,trunk,primary,secondary,tertiary,motorway_link,trunk_link,primary_link,secondary_link,tertiary_link
+- Minor roads: unclassified,residential,living_street,service,road
+- Path roads: pedestrian,track,footway,path,cycleway,steps
+- source : osmlint-point
+- geom type: point
+
+*CSV format file*
+```csv
+way,geom
+134560389,POINT(-70.88042406365275 -53.13251738810312)
+372763529,POINT(-68.3465931750834 -54.83180476500649)
+321933482,POINT(20.958139020949602 65.35181863156544)
+321933478,POINT(20.97037425264716 65.350604115794)
+392114458,POINT(21.48368066176772 65.34142612407359)
+253494016,POINT(21.3641497772187 65.35384360863901)
+
+```
+
 #### Crossing major highways
 
 **major-major,major-minor,major-path,minor-minor,minor-path,path-path**
