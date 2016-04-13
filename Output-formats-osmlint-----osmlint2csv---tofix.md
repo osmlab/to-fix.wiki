@@ -2,7 +2,6 @@
  **major,minor,footpath**
 - [Error detector](https://github.com/osmlab/osmlint/tree/master/validators/unconnectedHighways)
 - [CSV generator](https://github.com/osmlab/osmlint2csv/blob/master/converters/unconnectedHighways)
-- Major roads : motorway,trunk,primary,secondary,tertiary,motorway_link,trunk_link,primary_link,secondary_link,tertiary_link
 - Minor roads: unclassified,residential,living_street,service,road
 - Path roads: pedestrian,track,footway,path,cycleway,steps
 - source : osmlint-point
