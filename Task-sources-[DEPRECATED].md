@@ -1,3 +1,5 @@
+[DEPRECATED] Hard-coded CSV formats have been replaced with GeoJSONs.
+
 #### Broken polygons
 
 - Link : http://osmlab.github.io/to-fix/#/task/nonclosedways
