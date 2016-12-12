@@ -1,3 +1,5 @@
+[DEPRECATED] Hard-coded CSV formats have been replaced with GeoJSONs.
+
 Different sources generate varying CSV formats of map errors. This has to customised to be fed into To-fix. Here are examples of how to do the same.
 ##### Format for  "keepright" source 
 
