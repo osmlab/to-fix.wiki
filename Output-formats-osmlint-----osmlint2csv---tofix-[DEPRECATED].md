@@ -1,3 +1,5 @@
+[DECREPATED] Hard-coded CSV formats have been replaced by GeoJSONs.
+
 #### Unconnected major highways
  **major,minor,footpath**
 - [Error detector](https://github.com/osmlab/osmlint/tree/master/validators/unconnectedHighways)
