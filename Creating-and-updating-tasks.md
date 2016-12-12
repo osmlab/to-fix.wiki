@@ -1,26 +1,19 @@
-**Prepare your CSV file**
+**Preparing your GeoJSON file**
 
-To add a new task or to update an existing task, you need a data source of issues that needs to be loaded. Create a CSV file that matches the [format of existing tasks](Task data format). You can use [csvkit](https://csvkit.readthedocs.org/) to transform your existing CSV or XLS data.  To create a task in a new format, you will need to add the frontend logic to handle the data [here](https://github.com/osmlab/to-fix/blob/gh-pages/src/components/task.js#L40-L132).
+To add a new task or to update an existing task, you'll need to upload a valid [GeoJSON](http://geojson.org/) file. Each feature in the GeoJSON should have unique `id` property. File size upto 5 MB should work comfortably.
 
+### Creating a new task
 
-Existing data sources:
+- Login using your OpenStreetMap credentials
+- Go to `Admin` => `Add new task`
+- Fill in the task details and upload your GeoJSON
+- **The password is `mapbox`**
+- Click on `Create Task` button
 
-- https://github.com/osmlab/csv-err
-- https://github.com/mapbox/tile-reduce-watchbot/tree/mbtiles
+<img width="479" alt="screen shot 2016-12-12 at 11 40 14 am" src="https://cloud.githubusercontent.com/assets/11095038/21089640/d2a44ee6-c05f-11e6-9e33-25a4261973d7.png">
 
-### Create a new task in To-fix
+### Updating an existing task
 
-- Go to `Admin` --> `Add a task`
+When a task is complete, it can be updated with a new GeoJSON file. Select the task from the sidebar and go to `Admin` => `Edit task`. Edit the task details, re-enter the password and upload a new GeoJSON. Click `Update Task` when done.
 
-![image](https://cloud.githubusercontent.com/assets/1152236/10253863/8f375bec-6905-11e5-802f-4e5725d43544.png)
-
-- **source** If your CSV file matches with an existing format, mention the correct source
-- **randomize** Select if you dont want to-fix to load issues in random order
-
-### Update a task in To-fix
-
-When a task was completed , it can be updated with a new CSV,  select the task and  go to `Admin` --> `Edit this task`
-
-![image](https://cloud.githubusercontent.com/assets/1152236/10253843/679eff04-6905-11e5-999b-a2a59cd3ed50.png)
-
-- **Important** Loading a CSV in the incorrect format for the task can break the loader since the task cannot be updated till it is complete.
+<img width="483" alt="screen shot 2016-12-12 at 11 43 56 am" src="https://cloud.githubusercontent.com/assets/11095038/21089710/55c1ae7c-c060-11e6-8e42-b1365c17f31d.png">
