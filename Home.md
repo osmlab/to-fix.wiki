@@ -2,7 +2,6 @@ To-fix is a micro tasking tool for OpenStreetMap. If you have a list of issues t
 
 **Contributing tasks**
 - [Creating and updating tasks](Creating and updating tasks)
-- [Task sources](Task sources)
 
 **Fixing issues**
 - [List of open tasks](List of open tasks)
