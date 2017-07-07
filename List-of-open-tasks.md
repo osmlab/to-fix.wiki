@@ -1,4 +1,4 @@
-Here is a list of tasks that are available with to-fix for data improvisation.
+Here is a list of tasks that are available with to-fix for data improvement.
 
 Task|What is highlighted?|How to fix?|Screenshot
 ---|---|---|---
